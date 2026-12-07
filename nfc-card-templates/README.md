@@ -1,4 +1,4 @@
-Please see [Label Templates](https://tapto.wiki/Label_Templates) on the TapTo Wiki for more information on how to use these templates.
+These templates are from the TapTo era, the project's previous name. See [Labels](https://zaparoo.org/docs/labels/) in the Zaparoo documentation for current label guides.
 
 - TapTo Horizontal - © Tim Wilsie
 - TapTo Vertical - © Tim Wilsie

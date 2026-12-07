@@ -1,15 +1,16 @@
-# TapTo Media
+# Zaparoo Media
 
-- [TapTo Wiki](https://tapto.wiki/)
-- [Discord](https://wizzo.dev/discord)
+- [Zaparoo Documentation](https://zaparoo.org/docs/)
+- [Discord](https://zaparoo.org/discord)
 - [Contributors](#contributors)
 - [Licenses](#licenses)
+- [Trademarks](#trademarks)
 
 ---
 
-This is the media repository for the TapTo project. Here you will find all the assets to create your own TapTo labels, stickers, and other media.
+This is the media repository for the Zaparoo project. Here you will find assets for making your own labels, stickers and other media that work with Zaparoo.
 
-Please pay special attention to licensing information for each asset, as some assets may have different licensing terms. If there's no license information specified in a directory, the [Creative Commons Attribution-ShareAlike 4.0 International](/LICENSE) license applies.
+Please pay special attention to licensing information for each asset, as some assets have different licensing terms. If there's no license information specified in a directory, the [Creative Commons Attribution-ShareAlike 4.0 International](/LICENSE) license applies.
 
 The CC BY-SA 4.0 license allows you to use, remix, and share the assets, even commercially, as long as you provide appropriate credit and indicate if changes were made. If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original. Attribution should be given to the original creator(s) of the asset in all cases.
 
@@ -24,13 +25,16 @@ The CC BY-SA 4.0 license allows you to use, remix, and share the assets, even co
 
 This project's assets (e.g. image templates, 3D models, PCB designs) are licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](/LICENSE) license, unless explicitly noted otherwise.
 
-The TapTo logo was designed by and is © Ranny Snice. The terms of use for the logo are as follows:
+### Showing compatibility
 
-- The logo **MAY** be used on designs and artwork for tokens (e.g. label designs, printed stickers, pre-printed NFC cards), including those sold and held commercially, with the intent to show they're compatible with TapTo software and hardware.
-- The logo **MAY** be used on open source community hardware.
-- The logo **MAY** be used to link back to this repository or for similar promotional purposes of a strictly non-commercial nature (e.g. blog posts, social media, YouTube videos).
-- The logo **MUST NOT** be used on or for the marketing of closed source or commercial hardware (e.g. case designs, PCBs), without express permission from the project.
-- The logo **MUST NOT** be used for any other commercial products or purposes, without express permission from the project.
-- The shape and overall design of the logo **MUST NOT** be modified or distorted. You **MAY** change the colors if required.
+The [NFC Loading System](/nfc-loading-system) and [Universal Loading System](/universal-loading-system) marks are free to use under CC BY-SA 4.0, including on labels, cards and reader designs, to show they work with Zaparoo. You may also write "Works with Zaparoo" or "Compatible with Zaparoo" in plain text.
 
-Please contact the project if you are unsure about any of these licensing arrangements, or have any licensing requests.
+### Legacy TapTo assets
+
+TapTo was the project's previous name. The [TapTo logo](/tapto-logo), [card templates](/nfc-card-templates) and [reader label](/pn532-reader-label) are kept here for existing designs and are covered by their own licenses in each folder. The TapTo logo is © Ranny Snice and its terms of use are in [tapto-logo/README.md](/tapto-logo/README.md). These assets and their terms do not grant any rights to use the Zaparoo name or logos.
+
+## Trademarks
+
+The Zaparoo name and logos are trademarks of Wizzo Pty Ltd. They are not included in this repository and are not covered by any license here. They must not appear on card labels, reader or device designs, or other related items without prior written permission. See the [Terms of Use](https://zaparoo.org/terms/) for details.
+
+To sell something with the Zaparoo name or logo, email [trademark@zaparoo.com](mailto:trademark@zaparoo.com) to ask about a usage agreement.
